@@ -7,4 +7,4 @@ gateway: 172.16.1.2
 preferred DNS: 172.16.1.2
 
 
-AD/DNS services being installed onto MGMT01
+AD/DNS services being installed onto MGMT01 via server manager
