@@ -8,7 +8,7 @@ To make a redundant ADDS basically it's as simple as instead of making a new for
 
 **Install ADDS and create new forest**
 - Install-windows feature AD-Domain-Services -IncludeManagementTools
-- Install-ADDSForest -DomainName final.local
+- Install-ADDSForest -DomainName RJD.local
 - Restart
 
 Allow remote management (so you can manage on mgmt) 
@@ -19,6 +19,9 @@ Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
 Start-Service sshd
 Set-Service -Name sshd -StartupType 'Automatic'
 
-Now
+**Create a Domain Admin**
+New-ADUser -Name RJD-adm -AccountPassword sys265! -PasswordNeverExpires $true -Enabled $true
+Add-ADGroupMember -Identity "Domain Admins" -Members RJD-adm
+
 
 
