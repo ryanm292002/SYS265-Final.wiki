@@ -1,4 +1,4 @@
--Change Network address, hostname and gateway in sconfig
+1. Change Network address, hostname and gateway in sconfig
 DC1 config:
 IP : 172.16.1.12
 Gateway: 172.16.1.2
@@ -6,9 +6,9 @@ Hostname: dc1-RJD
 
 DC2 config:
 
-Once you have a connection you can add the server to the server manager in mgmt01
+_Once you have a connection you can add the server to the server manager in mgmt01_
 
-# Installing AD services and DNS services on DC1 then adding it to mgmt 1 which makes it easier to initially configure AD and DNS 
+2. Installing AD services and DNS services on DC1 then adding it to mgmt 1 which makes it easier to initially configure AD and DNS 
 
 To make a redundant ADDS basically it's as simple as instead of making a new forest you just add a second domain controller to an already existing forest. 
 
