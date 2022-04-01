@@ -1,4 +1,10 @@
-Change Network address, hostname and gateway in sconfig
+-Change Network address, hostname and gateway in sconfig
+DC1 config:
+IP : 172.16.1.12
+Gateway: 172.16.1.2
+Hostname: dc1-RJD
+
+DC2 config:
 
 Once you have a connection you can add the server to the server manager in mgmt01
 
