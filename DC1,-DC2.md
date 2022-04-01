@@ -12,7 +12,8 @@ Hostname dc2-RJD
 
 
 **DC1**
- _Installing AD services and DNS services on DC1 then adding it to mgmt 1 which makes it easier to initially configure AD and DNS _
+
+ _Installing AD services and DNS services on DC1 then adding it to mgmt 1 which makes it easier to initially configure AD and DNS_
 
 _To make a redundant ADDS basically it's as simple as instead of making a new forest you just add a second domain controller to an already existing forest. _
 
