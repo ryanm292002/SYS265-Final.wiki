@@ -10,3 +10,7 @@ name: mgmt01-RJD
 
 domain admin: RJD-adm
 admin: RJD
+
+Join domain created on DC1, make sure to change DNS on mgmt to the address of DC1
+
+Once mgmt is on the RJD domain we can add DC1 to server manager and easily manage our AD and DNS through the gui
