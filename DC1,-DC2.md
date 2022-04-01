@@ -45,6 +45,9 @@ On MGMT1 you install RSAT through add server roles and features, then you can ad
 
 3. Promoting it to domain controller and adding it the RJD domain,  when on the additional options section of promoting it to domain controller check off replicate from dc1 
 
+![image](https://user-images.githubusercontent.com/71150667/161312354-1e1f50af-a5b6-42cd-8515-dcd909de8e96.png)
+
+
 4. Add both ADDS and DNS tools through the add roles and features section of server manager
 
 
