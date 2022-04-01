@@ -6,9 +6,12 @@ IP : 172.16.1.12
 Gateway: 172.16.1.2
 Hostname: dc1-RJD
 
-DC2 config:
+DC2 config: 172.16.1.13 
+Gateway: 172.16.1.12
+Hostname dc2-RJD
 
 
+**DC1**
  _Installing AD services and DNS services on DC1 then adding it to mgmt 1 which makes it easier to initially configure AD and DNS _
 
 _To make a redundant ADDS basically it's as simple as instead of making a new forest you just add a second domain controller to an already existing forest. _
@@ -34,6 +37,15 @@ Allow remote management (so you can manage on mgmt)
 
 3. 
 On MGMT1 you install RSAT through add server roles and features, then you can add DC1 to server manager and use AD and DNS tools
+
+**DC2**
+1. Config network through sconfig, change hostname, add to DNS 
+
+2. Once that's configured, joined it to RJD domain through sconfig, then can be added to server manager on mgmt01
+
+3. Promoting it to domain controller and adding it the RJD domain,  when on the additional options section of promoting it to domain controller check off replicate from dc1 
+
+4. Add both ADDS and DNS tools through the add roles and features section of server manager
 
 
 
