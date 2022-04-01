@@ -16,7 +16,16 @@ edit the /etc/netplan/CONFIGFILENAME.yaml
 
 run _netplan apply_
 
-4. 
+4. update
+run apt-get update
+
+5. 
 
 hostnamectl set-hostname mgmt2-RJD
+
+6 . Install Realmd to add mgmt2 to domain
+
+- sudo apt -y install realmd sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
+- realm discover RJD.local
+- realm join RJD.local
 
