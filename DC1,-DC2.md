@@ -20,7 +20,7 @@ Allow remote management (so you can manage on mgmt)
 <br>Set-Service -Name sshd -StartupType 'Automatic'
 
 **Create a Domain Admin**
-<br>New-ADUser -Name RJD-adm -AccountPassword sys265! -PasswordNeverExpires $true -Enabled $true
+<br>New-ADUser -Name RJD-adm -AccountPassword (ConvertTo-SecureString -AsPlainText "sys265!" -Force) -PasswordNeverExpires $true -Enabled $true
 <br>Add-ADGroupMember -Identity "Domain Admins" -Members RJD-adm
 
 
