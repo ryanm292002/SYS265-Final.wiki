@@ -12,16 +12,16 @@ To make a redundant ADDS basically it's as simple as instead of making a new for
 - Restart
 
 Allow remote management (so you can manage on mgmt) 
-Set-NetFirewallRule -DisplayGroup "Remote Event Log management" -Enabled True
+<br>Set-NetFirewallRule -DisplayGroup "Remote Event Log management" -Enabled True
 
 **Install SSH**
-Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
-Start-Service sshd
-Set-Service -Name sshd -StartupType 'Automatic'
+<br>Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+<br>Start-Service sshd
+<br>Set-Service -Name sshd -StartupType 'Automatic'
 
 **Create a Domain Admin**
-New-ADUser -Name RJD-adm -AccountPassword sys265! -PasswordNeverExpires $true -Enabled $true
-Add-ADGroupMember -Identity "Domain Admins" -Members RJD-adm
+<br>New-ADUser -Name RJD-adm -AccountPassword sys265! -PasswordNeverExpires $true -Enabled $true
+<br>Add-ADGroupMember -Identity "Domain Admins" -Members RJD-adm
 
 
 
