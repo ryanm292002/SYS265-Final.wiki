@@ -1,12 +1,21 @@
 1. 
-Change PW
+Change PW occurs when first logging in 
 
-Network Config:
-172.16.1.24
-255.255.255.0
-172.16.1.2
+2.
 
-Hostname: MGMT2-RJD
+Use the following commands to add a new sudo user:
+adduser username
+usermod -aG sudo username
 
-2. Join MGMT2 to RJD domain
+3. 
+
+TO CONFIG NETWORK: Networking
+edit the /etc/netplan/CONFIGFILENAME.yaml
+
+![image](https://user-images.githubusercontent.com/71150667/161331591-188a935b-451e-4c4d-a825-efc59ba21aea.png)
+
+
+4. 
+
+hostnamectl set-hostname mgmt2-RJD
 
