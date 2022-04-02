@@ -1,0 +1,38 @@
+# Util setup
+
+1. Log into local champuser account
+
+2. **sudo nmtui**
+
+3. Edit a connection
+
+4. ens192
+
+5. IPv4 Configuration - Change to Manual and hit \<Show>
+
+6. Set IP Addressing
+<br> IP Address: 172.16.1.15/24
+<br> Gateway: 172.16.1.2
+<br> DNS Servers: 172.16.1.12 & 13
+<br> Search domains: RJD.local
+<br> Require IPv4 addressing for this connection
+
+7. \<OK>
+
+8. \<Back>
+
+9. Set system hostname
+
+**dhcp1-RJD** and **dhcp2-RJD** respectively
+
+10. sudo yum install -y realmd oddjob oddjob-mkhomedir sssd samba-common-tools
+
+11. sudo realm join RJD.local --user RJD-adm
+
+12. Authenticate with domain admin password
+
+13. **realm list** to verify the command was successful
+
+14. reboot
+
+15. Add DNS entry on mgmt1-RJD
