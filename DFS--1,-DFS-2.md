@@ -1,1 +1,46 @@
 # DFS 1 & 2 Setup Documentation
+
+1. Change Network Adapter settings in vSphere to group3 LAN
+
+2. Change local administrator password
+
+3. **sconfig** to configure Ip information
+
+4. Option 8 for network settings
+
+5. Option 1 for the network adapter
+
+6. Option 1 to set the IP addressing information
+<br> **DFS1**
+<br> Static IP Address: 172.16.1.21
+<br> Subnet Mask: 255.255.255.0
+<br> Default Gateway: 172.16.1.2
+
+<br> **DFS2**
+<br> Static IP Address: 172.16.1.22
+<br> Subnet Mask: 255.255.255.0
+<br> Default Gateway: 172.16.1.2
+
+7. Option 2
+<br> Preferred DNS Server: 172.16.1.12
+<br> Secondary DNS Server: 172.16.1.13
+
+8. Option 4 - Return to menu
+
+9. Option 1
+
+10. D (for Domain)
+
+11. Specify domain and domain admin username
+
+12. Provide admin password
+
+13. Yes when asked to change computer name before restart
+
+14. Change name to **dfs1-RJD** and **dfs2-RJD** respectively
+
+15. Provide domain admin username
+
+16. Authenticate with the password
+
+17. Yes to restart now
