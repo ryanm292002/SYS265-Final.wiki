@@ -22,8 +22,7 @@
 8. \<Back>
 
 9. Set system hostname
-
-**dhcp1-RJD** and **dhcp2-RJD** respectively
+<br> util-RJD
 
 10. sudo yum install -y realmd oddjob oddjob-mkhomedir sssd samba-common-tools
 
