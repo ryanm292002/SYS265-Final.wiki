@@ -45,3 +45,5 @@
 16. Authenticate with the password
 
 17. Yes to restart now
+
+18. Add DNS entry on mgmt1-RJD
