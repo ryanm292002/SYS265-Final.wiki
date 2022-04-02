@@ -11,6 +11,7 @@
 5. Option 1 for the network adapter
 
 6. Option 1 to set the IP addressing information
+
 <br> **DFS1**
 <br> Static IP Address: 172.16.1.21
 <br> Subnet Mask: 255.255.255.0
