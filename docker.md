@@ -21,3 +21,7 @@
 9. realm list - this verifies that the domain has been joined
 
 10. reboot
+
+11. Add DNS entry on mgmt01
+
+___
