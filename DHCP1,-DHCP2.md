@@ -1,5 +1,7 @@
 # DHCP1 and DHCP2 Setup
 
+**Note: Change vSphere network adapter to group 3 LAN**
+
 1. Log into local champuser account
 
 2. **sudo nmtui**
