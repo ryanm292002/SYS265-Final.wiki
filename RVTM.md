@@ -14,3 +14,8 @@
 | 12 | Use Ansible to install a yum package. | (Link to test) |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | (Link to test) |
 | 14 | Use Ansible to add a new Windows domain user. | (Link to test) |
+
+
+# Test 1
+(AD Redundency)
+- This can be done by turning off one of the dc, and then going into mgmt1 or w1 and prove you can still access domain stuff
