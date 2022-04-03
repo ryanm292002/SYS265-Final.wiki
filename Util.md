@@ -1,6 +1,6 @@
 # Util setup
 
-1. Log into local champuser account
+1. Log into local champuser account. Change password with **passwd champuser**
 
 2. **sudo nmtui**
 
