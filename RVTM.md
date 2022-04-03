@@ -19,3 +19,6 @@
 # Test 1
 (AD Redundency)
 - This can be done by turning off one of the dc, and then going into mgmt1 or w1 and prove you can still access domain stuff, possibly nslookup to prove whichever dc is still up is the one providing DNS and AD services
+# Test 5
+(Joined Systems to Domain)
+- By using Powershell we listed all domain joined computers sorted by operating systems
