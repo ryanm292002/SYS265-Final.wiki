@@ -46,9 +46,11 @@
 
 17. Yes to restart now
 
-18. Add DNS entry on mgmt1-RJD
+18. Add DNS entry on mgmt01-RJD
 
 #Allow ICMP
 
 From powershell:
 <br> netsh advfirewall firewall add rule name="ICMP Allow incoming V4 echo request" protocol="icmpv4:8,any" dir=in action=allow
+
+___
