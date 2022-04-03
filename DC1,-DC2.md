@@ -39,7 +39,7 @@ Allow remote management (so you can manage on mgmt)
 3. 
 On MGMT1 you install RSAT through add server roles and features, then you can add DC1 to server manager and use AD and DNS tools
 
-**DC2**
+ **DC2**
 1. Config network through sconfig, change hostname, add to DNS 
 
 2. Once that's configured, joined it to RJD domain through sconfig, then can be added to server manager on mgmt01
