@@ -34,4 +34,6 @@
 
 14. reboot
 
-15. Add DNS entry on mgmt1-RJD
+15. Add DNS entry on mgmt01-RJD
+
+___
