@@ -20,7 +20,7 @@ _To make a redundant ADDS basically it's as simple as instead of making a new fo
 2. 
 
 (on dc1) **Install ADDS and create new forest**
-- Install-windows feature AD-Domain-Services -IncludeManagementTools
+- Install-windowsfeature AD-Domain-Services -IncludeManagementTools
 - Install-ADDSForest -DomainName RJD.local
 - Restart
 
