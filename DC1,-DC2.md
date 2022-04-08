@@ -28,9 +28,8 @@ Allow remote management (so you can manage on mgmt)
 <br>Set-NetFirewallRule -DisplayGroup "Remote Event Log management" -Enabled True
 
 **Install SSH**
-<br>Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
-<br>Start-Service sshd
-<br>Set-Service -Name sshd -StartupType 'Automatic'
+PS C:\> Add-WindowsCapability -Online -Name OpenSSH.Client* <br>
+PS C:\>Add-WindowsCapability -Online -Name OpenSSH.Server*
 
 **Create a Domain Admin**
 <br>New-ADUser -Name RJD-adm -AccountPassword (ConvertTo-SecureString -AsPlainText "sys265!" -Force) -PasswordNeverExpires $true -Enabled $true
