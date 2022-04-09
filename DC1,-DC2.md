@@ -7,8 +7,10 @@ Gateway: 172.16.1.2
 Hostname: dc1-RJD
 
 DC2 config: 172.16.1.13 
-Gateway: 172.16.1.12
+Gateway: 172.16.1.2
 Hostname dc2-RJD
+
+DNS: 172.16.1.12
 
 
 **DC1**
