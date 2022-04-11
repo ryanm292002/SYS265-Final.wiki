@@ -2,7 +2,7 @@
 
 **Note: Change vSphere network adapter to group 3 LAN**
 
-1. Log into local champuser account. Change password with *passwd champuser**.
+1. Log into local champuser account. Add a new local sudo user with **useradd (username)**, **usermod -aG wheel** and **passwd (username)**.
 
 2. **sudo nmtui**
 
