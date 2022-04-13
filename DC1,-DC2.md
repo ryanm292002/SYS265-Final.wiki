@@ -40,6 +40,8 @@ PS C:\>Add-WindowsCapability -Online -Name OpenSSH.Server*
 3. 
 On MGMT1 you install RSAT through add server roles and features, then you can add DC1 to server manager and use AD and DNS tools
 
+4. You can then manage DNS to now make DNS entries. On the left you have youre foward lookup zones and your reverse zones. You have to add the reverse zone by entering the subnet of the IP: 172.16.1. then you can contact computers by hostname
+
  **DC2**
 1. Config network through sconfig, change hostname, add to DNS 
 
@@ -51,6 +53,8 @@ On MGMT1 you install RSAT through add server roles and features, then you can ad
 
 
 4. Add both ADDS and DNS tools through the add roles and features section of server manager
+
+5. Add 172.16.1 reverse zone to DNS manager for hostname lookup. 
 
 
 
