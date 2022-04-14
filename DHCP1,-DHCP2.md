@@ -50,7 +50,7 @@
 
 ___
 
-Config DHCP services on DHCP 1
+Config DHCP services on DHCP 1 and DHCP 2
 
 1. yum install dhcp
 
