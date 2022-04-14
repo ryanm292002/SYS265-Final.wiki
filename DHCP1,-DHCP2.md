@@ -52,4 +52,16 @@ ___
 
 Config DHCP services on DHCP 1
 
-1.link used to config dhcp on centos: https://elearningsurasakblog.wordpress.com/2019/09/24/how-to-install-and-configure-dhcp-server-on-centos7/
+1. yum install dhcp
+
+2. nano /etc/dhcp/dhcpd.conf
+![image](https://user-images.githubusercontent.com/71150667/163317784-5715bc53-54d4-4bff-8295-c3e2b20f31c2.png)
+
+3. cd /etc/sysconfig/network-scripts/
+nano ifcfg-ens192
+
+- change BOOTPROTO to =dhcp
+
+- change ONBOOT to =yes
+
+4. systemctl start dhcpd/ systemctl enable dhcpd
