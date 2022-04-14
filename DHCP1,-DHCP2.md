@@ -49,3 +49,7 @@
 15. Add DNS entry on mgmt01-RJD
 
 ___
+
+Config DHCP services on DHCP 1
+
+1. Add DHCP1 to the server manager on mgmt1
