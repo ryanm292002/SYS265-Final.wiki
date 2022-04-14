@@ -30,3 +30,13 @@ run _hostnamectl set-hostname mgmt2-RJD_
 - realm discover RJD.local
 - realm join RJD.local
 
+7. Add DNS entry on MGMT01
+
+___
+# Ansible Setup
+
+1. Login with a sudo user
+
+2. Run: *sudo apt install ansible sshpass python3-paramiko*
+
+3. Need to make deployer account and setup ssh stuff.
