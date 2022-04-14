@@ -52,4 +52,4 @@ ___
 
 Config DHCP services on DHCP 1
 
-1. Add DHCP1 to the server manager on mgmt1
+1.link used to config dhcp on centos: https://elearningsurasakblog.wordpress.com/2019/09/24/how-to-install-and-configure-dhcp-server-on-centos7/
