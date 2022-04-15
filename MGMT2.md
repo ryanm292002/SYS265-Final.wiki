@@ -39,4 +39,18 @@ ___
 
 2. Run: *sudo apt install ansible sshpass python3-paramiko*
 
-3. Need to make deployer account and setup ssh stuff.
+3. *Adduser deployer*
+
+4. *sudo usermod -aG sudo deployer*
+
+5. *passwd deployer* (this needs to be the same password as util)
+
+6. *ssh-copy-id -i /home/deployer/id_rsa.pub deployer@util-RJD*
+
+7. *eval $(ssh-agent)*
+
+8. *ssh-add -t 14400*
+
+9. Now util and mgmt2 can SSH without a password.
+
+10. 
