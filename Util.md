@@ -37,3 +37,10 @@
 15. Add DNS entry on mgmt01-RJD
 
 ___
+
+Ansible on util 
+1. make deployer user: adduser deployer
+
+2. make /etc/sudoers.d/rjd file
+
+add: ![image](https://user-images.githubusercontent.com/71150667/163501094-f42a3fba-124f-4ff3-85e4-e5fdae149c6f.png)
