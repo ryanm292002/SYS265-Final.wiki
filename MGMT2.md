@@ -60,3 +60,4 @@ ___
 util-RJD
 </pre>
 
+11. Now we can run ansible commands: ansible all -m ping -i inventory.txt
