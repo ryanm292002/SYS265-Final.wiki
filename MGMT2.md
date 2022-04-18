@@ -53,4 +53,10 @@ ___
 
 9. Now util and mgmt2 can SSH without a password.
 
-10. 
+10. Create inventory.txt in /etc/ansible formatted as follows:
+
+<pre>
+[util]
+util-RJD
+</pre>
+
