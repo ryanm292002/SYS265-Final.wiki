@@ -45,4 +45,8 @@ Ansible on util
 
 add: ![image](https://user-images.githubusercontent.com/71150667/163501094-f42a3fba-124f-4ff3-85e4-e5fdae149c6f.png)
 
-3. 
+3. Open firewall port 22 = *sudo firewall-cmd --add-port=22/tcp --permanent*
+
+4. Reload firewall
+
+5. Make sure copied id_rsa.pub ends up in /home/deployer/.ssh/authorized_keys directory
