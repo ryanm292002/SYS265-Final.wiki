@@ -41,7 +41,6 @@ dhcp2-RJD
 
 [ubuntu]
 docker-RJD
-mgmt2-RJD
 </pre>
 
 2. For each managed node, I must add the sudoers file and the public key of the control node using the following procedure
