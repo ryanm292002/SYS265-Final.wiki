@@ -53,4 +53,11 @@
 From powershell:
 <br> netsh advfirewall firewall add rule name="ICMP Allow incoming V4 echo request" protocol="icmpv4:8,any" dir=in action=allow
 
+# SETUP DFS FILE SHARES
+1. Add both dfs1 and dfs2 to server manager on mgmt1
+
+2. 
+- Through server manager add file server and DFS replication to Dfs 1 & 2
+
+- Add the DFS manager, DFS replication and DFS namespace on mgmt1
 ___
