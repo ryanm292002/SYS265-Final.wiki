@@ -41,11 +41,19 @@ dhcp2-RJD
 
 [ubuntu]
 docker-RJD
+
+[windows]
+dfs1-RJD
+dfs2-RJD
+mgmt01-RJD
+dc1-RJD
+dc2-RJD
+
 </pre>
 
 2. For each managed node, I must add a deployer user, and add the sudoers file and the public key of the control node using the following procedure
 
-3. On each host **vi /etc/sudoers.d/rjd**
+3. On each Linux host **vi /etc/sudoers.d/rjd**
 
 <pre>
 deployer         ALL=(ALL)         NOPASSWD: ALL
