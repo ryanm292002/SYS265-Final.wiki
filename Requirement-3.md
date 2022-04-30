@@ -54,4 +54,5 @@ deployer         ALL=(ALL)         NOPASSWD: ALL
 4. From mgmt2-RJD, run **ssh-copy-id -i /home/deployer/.ssh/id_rsa.pub (hostname goes here)**
 
 5. Then, to verify connectivity, run **ansible all -m ping -i inventory.txt**
+![ansiblePONG](https://user-images.githubusercontent.com/71150744/166117741-16a9367e-ca14-4d7f-8cf1-9d23a3c8dc71.PNG)
 
