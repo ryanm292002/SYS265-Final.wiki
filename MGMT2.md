@@ -33,31 +33,3 @@ run _hostnamectl set-hostname mgmt2-RJD_
 7. Add DNS entry on MGMT01
 
 ___
-# Ansible Setup
-
-1. Login with a sudo user
-
-2. Run: *sudo apt install ansible sshpass python3-paramiko*
-
-3. *Adduser deployer*
-
-4. *sudo usermod -aG sudo deployer*
-
-5. *passwd deployer* (this needs to be the same password as util)
-
-6. *ssh-copy-id -i /home/deployer/id_rsa.pub deployer@util-RJD*
-
-7. *eval $(ssh-agent)*
-
-8. *ssh-add -t 14400*
-
-9. Now util and mgmt2 can SSH without a password.
-
-10. Create inventory.txt in /etc/ansible formatted as follows:
-
-<pre>
-[util]
-util-RJD
-</pre>
-
-11. Now we can run ansible commands: *ansible all -m ping -i inventory.txt*
