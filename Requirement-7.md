@@ -55,4 +55,5 @@
 3. Run **sudo docker-compose up -d**
 
 4. To verify install, run **curl localhost:80**
+
 ![dockerUP](https://user-images.githubusercontent.com/71150744/166115443-3987eef2-933d-45fe-be37-09739607005b.PNG)
