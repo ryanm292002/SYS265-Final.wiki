@@ -55,8 +55,8 @@ Config DHCP services on DHCP 1 and DHCP 2
 1. yum install dhcp
 
 2. nano /etc/dhcp/dhcpd.conf
-dhcp1: .50-74
-dhcp2: .75-100
+dhcp1: .150-174
+dhcp2: .175-200
 ![image](https://user-images.githubusercontent.com/71150667/163317784-5715bc53-54d4-4bff-8295-c3e2b20f31c2.png)
 
 3. cd /etc/sysconfig/network-scripts/
