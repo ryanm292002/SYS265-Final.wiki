@@ -90,4 +90,5 @@ To ping Windows workstations using Ansible, I must run the following:
 ansible windows -i inventory.txt -m win_ping -u rjd-adm@rjd.local --ask-pass 
 </pre>
 
+![ansiblewinPONG](https://user-images.githubusercontent.com/71150744/166121751-5906f1f1-de1e-49b1-bf2d-ad436fe18025.PNG)
 
