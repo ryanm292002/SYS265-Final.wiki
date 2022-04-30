@@ -44,4 +44,15 @@ docker-RJD
 mgmt2-RJD
 </pre>
 
-2. 
+2. For each managed node, I must add the sudoers file and the public key of the control node using the following procedure
+
+3. On each host **vi /etc/sudoers.d/rjd**
+
+<pre>
+deployer         ALL=(ALL)         NOPASSWD: ALL
+</pre>
+
+4. From mgmt2-RJD, run **ssh-copy-id -i /home/deployer/.ssh/id_rsa.pub (hostname goes here)**
+
+5. Then, to verify connectivity, run **ansible all -m ping -i inventory.txt**
+
