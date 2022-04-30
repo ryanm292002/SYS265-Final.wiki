@@ -43,7 +43,7 @@ dhcp2-RJD
 docker-RJD
 </pre>
 
-2. For each managed node, I must add the sudoers file and the public key of the control node using the following procedure
+2. For each managed node, I must add a deployer user, and add the sudoers file and the public key of the control node using the following procedure
 
 3. On each host **vi /etc/sudoers.d/rjd**
 
