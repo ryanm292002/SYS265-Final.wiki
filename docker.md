@@ -4,7 +4,7 @@
 
 2. Log into champuser.
 
-3. Add a new local sudo user with **useradd (username)**, **usermod -aG wheel** and **passwd (username)**.
+3. Add a new local sudo user with **useradd (username)**, **usermod -aG sudo** and **passwd (username)**.
 
 4. Run **sudo vi /etc/netplan/00-installer-config.yaml**, and edit it to the following:
 
