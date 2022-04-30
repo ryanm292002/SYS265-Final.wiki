@@ -3,7 +3,7 @@
 Network config:
 <br> ip: 172.16.1.14/24
 <br> gateway: 172.16.1.2
-<br> preferred DNS: 172.16.1.2 (fw01, gonna change to dc1 address once its working)
+<br> preferred DNS: 172.16.1.12 / 172.16.1.13
 <br> name: mgmt01-RJD
 
 
