@@ -8,7 +8,7 @@
 | 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [link](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-6) |
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | [Link](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-7) |
 | 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [link](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-8) |
-| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [Link to test] (https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-9) |
+| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [Link to test](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-9) |
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [Link](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-10) |
 | 11 | Use Ansible to install an apt-package. | [Link](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-11) |
 | 12 | Use Ansible to install a yum package. | [Link](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-12) |
