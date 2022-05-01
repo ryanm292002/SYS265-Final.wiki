@@ -13,7 +13,7 @@
 | 11 | Use Ansible to install an apt-package. | [Link](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-11) |
 | 12 | Use Ansible to install a yum package. | [Link](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-12) |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [Link](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-13) |
-| 14 | Use Ansible to add a new Windows domain user. | (Link to test) |
+| 14 | Use Ansible to add a new Windows domain user. | [Link](https://github.com/ryanm292002/SYS265-Final/wiki/Requirement-14) |
 
 
 
