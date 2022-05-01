@@ -9,7 +9,7 @@
 
 - Go to Active Directory Users and Computers on MGMT1
 - Create a new OU called "Workstations"
--- Action -> New -> Organizational Unit
+- Action -> New -> Organizational Unit
 
 
 
