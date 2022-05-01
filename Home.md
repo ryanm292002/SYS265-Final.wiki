@@ -6,5 +6,3 @@ This is our sys265 final project. Use the navigation bar on the right to find ou
 
 CONTENT OF OUR PROJECT:
 
-| Page Name |  link |
-|-----------|-------|
