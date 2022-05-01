@@ -6,5 +6,8 @@ Allow port 3389 through the firewall to allow RDP
 - Do the same thing on W2
 # Creating OU's
 
+Go to Active Directory Users and Computers on MGMT1
+
+
 
 
