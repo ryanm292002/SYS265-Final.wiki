@@ -14,6 +14,20 @@
 - Click on Computers
 - Right click on W1, click on Move, and move it to the new OU you just created
 - Do the same for W2
+# Group Policy Management Editor for RDP 
+
+- Open Group Policy Management Editor
+- Create a new GPO
+- Right click on the new OU -> Click on "Create a GPO in this domain, and Link it here"
+- Name it "Workstation Policy"
+- Edit GPO to allow RDP between W1 and W2
+- Right click on new GPO
+- Click on "Edit..."
+- Go to Computer Configuration -> Policies -> Administrative Templates -> Windows Components -> Remote Desktop Services -> Remote Desktop Session Host -> Connections
+- Right click on "Allow users to connect remotely by using Remote Desktop Services" and click Edit
+- On the left hand side of the page click on Enabled and then press "Apply" and "OK".
+- Go to the command prompt on W1 and W2 and run the command "gpupdate /force". Then reboot them
+
 
 
 
