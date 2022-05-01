@@ -15,3 +15,6 @@
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | (Link to test) |
 | 14 | Use Ansible to add a new Windows domain user. | (Link to test) |
 
+
+
+
